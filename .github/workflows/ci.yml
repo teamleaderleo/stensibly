@@ -374,6 +374,7 @@ jobs:
             convex-test-output.txt
             worker-check-output.txt
           if-no-files-found: ignore
+          retention-days: 3
 
   runtime-parity:
     if: >-
@@ -443,6 +444,7 @@ jobs:
           name: runtime-parity-diagnostics
           path: runtime-parity-output.txt
           if-no-files-found: ignore
+          retention-days: 3
 
   serial-full:
     needs: [browser-evidence, test, runtime-parity]
@@ -598,6 +600,7 @@ jobs:
             worker-check-output.txt
             runtime-parity-output.txt
           if-no-files-found: ignore
+          retention-days: 3
 
   validation-receipt:
     name: exact-ref-validation-receipt
